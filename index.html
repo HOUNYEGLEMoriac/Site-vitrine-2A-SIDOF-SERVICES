@@ -9,6 +9,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="images/logo.png">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
 </head>
@@ -79,7 +81,7 @@
     <div class="visual rv">
       <figure class="hero-img">
         <svg class="i big" aria-hidden="true"><use href="#code"/></svg>
-        <img src="images/hero.jpg" alt="Équipe 2A SIDOF SERVICES au travail" onerror="this.remove()">
+        <img src="images/hero.jpg" fetchpriority="high" decoding="async" alt="Équipe 2A SIDOF SERVICES au travail" onerror="this.remove()">
       </figure>
       <div class="chip c1"><span class="ci"><svg class="i"><use href="#shield"/></svg></span><span><b>Cybersécurité</b><small>Surveillance active</small></span></div>
       <div class="chip c2"><span class="ci v"><svg class="i"><use href="#cpu"/></svg></span><span><b>Intelligence artificielle</b><small>Tâches automatisées</small></span></div>
@@ -108,7 +110,7 @@
 
     <div class="about-side">
       <figure class="photo rv">
-        <img src="images/about.jpg" alt="Équipe 2A SIDOF SERVICES" loading="lazy" onerror="this.remove()">
+        <img src="images/about.jpg" alt="Équipe 2A SIDOF SERVICES" loading="lazy" decoding="async" onerror="this.remove()">
         <figcaption><svg class="i"><use href="#pin"/></svg> Siège · Mènontin, Cotonou</figcaption>
       </figure>
       <div class="stats">
@@ -132,7 +134,7 @@
 
     <div class="svc-grid">
       <article class="svc rv" style="--a:#19e68c;--b:#0ea5e9">
-        <div class="media"><svg class="i big"><use href="#code"/></svg><img src="images/service-1.jpg" alt="Sites web et applications mobiles" loading="lazy" onerror="this.remove()"><em>01</em></div>
+        <div class="media"><svg class="i big"><use href="#code"/></svg><img src="images/service-1.jpg" alt="Sites web et applications mobiles" decoding="async" onerror="this.remove()"><em>01</em></div>
         <div class="body">
           <h3>Sites web &amp; applications mobiles</h3>
           <p>Sites vitrines, plateformes sur mesure et applications Android/iOS rapides, élégantes et pensées pour convertir.</p>
@@ -141,7 +143,7 @@
       </article>
 
       <article class="svc rv" style="--a:#f59e0b;--b:#ef4444">
-        <div class="media"><svg class="i big"><use href="#cart"/></svg><img src="images/service-2.jpg" alt="E-commerce" loading="lazy" onerror="this.remove()"><em>02</em></div>
+        <div class="media"><svg class="i big"><use href="#cart"/></svg><img src="images/service-2.jpg" alt="E-commerce" decoding="async" onerror="this.remove()"><em>02</em></div>
         <div class="body">
           <h3>E-commerce</h3>
           <p>Boutiques en ligne complètes avec paiement sécurisé (Mobile Money, cartes) et suivi des commandes.</p>
@@ -150,7 +152,7 @@
       </article>
 
       <article class="svc rv" style="--a:#8b7bff;--b:#22d3ee">
-        <div class="media"><svg class="i big"><use href="#layers"/></svg><img src="images/service-3.jpg" alt="Logiciels de gestion" loading="lazy" onerror="this.remove()"><em>03</em></div>
+        <div class="media"><svg class="i big"><use href="#layers"/></svg><img src="images/service-3.jpg" alt="Logiciels de gestion" decoding="async" onerror="this.remove()"><em>03</em></div>
         <div class="body">
           <h3>Logiciels de gestion</h3>
           <p>ERP, CRM et solutions RH pour piloter ventes, stocks, clients et équipes depuis un seul tableau de bord.</p>
@@ -159,7 +161,7 @@
       </article>
 
       <article class="svc rv" style="--a:#ec4899;--b:#8b5cf6">
-        <div class="media"><svg class="i big"><use href="#cpu"/></svg><img src="images/service-4.jpg" alt="Intelligence artificielle" loading="lazy" onerror="this.remove()"><em>04</em></div>
+        <div class="media"><svg class="i big"><use href="#cpu"/></svg><img src="images/service-4.jpg" alt="Intelligence artificielle" decoding="async" onerror="this.remove()"><em>04</em></div>
         <div class="body">
           <h3>Intelligence artificielle</h3>
           <p>Assistants intelligents, chatbots et automatisation pour gagner du temps et mieux exploiter vos données.</p>
@@ -168,7 +170,7 @@
       </article>
 
       <article class="svc rv" style="--a:#10b981;--b:#0f766e">
-        <div class="media"><svg class="i big"><use href="#shield"/></svg><img src="images/service-5.jpg" alt="Cybersécurité" loading="lazy" onerror="this.remove()"><em>05</em></div>
+        <div class="media"><svg class="i big"><use href="#shield"/></svg><img src="images/service-5.jpg" alt="Cybersécurité" decoding="async" onerror="this.remove()"><em>05</em></div>
         <div class="body">
           <h3>Cybersécurité</h3>
           <p>Audit, sécurisation de vos plateformes et surveillance continue contre les cyberattaques et la fraude.</p>
