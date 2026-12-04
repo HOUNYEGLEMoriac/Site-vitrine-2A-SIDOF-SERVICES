@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2A SIDOF SERVICES | Simplifiez, protégez, automatisez</title>
+<meta name="description" content="Agence de développement numérique et services informatiques intégrés. Cotonou, Paris, Abidjan, Kinshasa. Solutions digitales sans frontières.">
+<script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'dark')}catch(e){}document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Icônes -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="code" viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+  <symbol id="cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.4L3 21z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .7a3.5 3.5 0 0 1-1.7-1.7l.7-1-1-2L9 9.5z"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+</svg>
+
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="bar" id="bar"></div>
+
+<!-- ========== NAVIGATION ========== -->
+<header class="header" id="header">
+  <div class="wrap head-in">
+    <a href="#accueil" class="logo">
+      <span class="mark"><b>2A</b><img src="images/logo.png" alt="" onerror="this.remove()"></span>
+      <span class="logo-t"><strong>2A SIDOF</strong><small>SERVICES</small></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-main nav-cta">Démarrer un projet</a>
+    </nav>
+
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Langue / Language"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg><button type="button" data-lang="fr" class="on" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <button class="round" id="theme" type="button" aria-label="Changer de thème">
+        <svg class="i i-moon"><use href="#moon"/></svg><svg class="i i-sun"><use href="#sun"/></svg>
+      </button>
+      <button class="round burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<main>
+<!-- ========== ACCUEIL ========== -->
+<section class="hero" id="accueil">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="pill rv"><span class="pulse"></span> Simplifiez · Protégez · Automatisez</p>
+      <h1 class="rv">Le partenaire digital qui vous aide à <span class="word" id="word">simplifier</span></h1>
+      <p class="lead rv">Fondée en 2020 avec une vision mondiale, <strong>2A SIDOF SERVICES</strong> accompagne particuliers, entrepreneurs et entreprises dans leur transformation digitale, au-delà des frontières.</p>
+      <div class="cta rv">
+        <a class="btn btn-main" href="#contact">Démarrer un projet <svg class="i"><use href="#arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#services">Nos services</a>
+      </div>
+    </div>
+
+    <div class="visual rv">
+      <figure class="hero-img">
+        <svg class="i big" aria-hidden="true"><use href="#code"/></svg>
+        <img src="images/hero.jpg" alt="Équipe 2A SIDOF SERVICES au travail" onerror="this.remove()">
+      </figure>
+      <div class="chip c1"><span class="ci"><svg class="i"><use href="#shield"/></svg></span><span><b>Cybersécurité</b><small>Surveillance active</small></span></div>
+      <div class="chip c2"><span class="ci v"><svg class="i"><use href="#cpu"/></svg></span><span><b>Intelligence artificielle</b><small>Tâches automatisées</small></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track">
+  <span>Sites web</span><span>Applications mobiles</span><span>E-commerce</span><span>ERP · CRM · RH</span><span>Intelligence artificielle</span><span>Cybersécurité</span><span>Branding</span><span>GED / OCR</span><span>Matériel informatique</span><span>Intermédiation commerciale</span>
+</div></div>
+
+<!-- ========== À PROPOS ========== -->
+<section class="section" id="apropos">
+  <div class="wrap about">
+    <div>
+      <p class="eyebrow rv">À propos</p>
+      <h2 class="rv">Une agence née à Cotonou, <span class="grad">pensée pour le monde</span></h2>
+      <p class="muted rv"><strong>2A SIDOF SERVICES</strong> est une agence de développement numérique et de services informatiques intégrés. Elle couvre <strong>12 domaines d'expertise</strong> : sites web, applications mobiles, e-commerce, logiciels de gestion, intelligence artificielle, cybersécurité, branding, dématérialisation, matériel informatique et intermédiation commerciale.</p>
+      <p class="muted rv">Siège social à <strong>Mènontin, Cotonou (Bénin)</strong>, avec des bureaux de représentation à <strong>Paris</strong>, <strong>Abidjan</strong> et <strong>Kinshasa</strong>.</p>
+      <div class="values">
+        <div class="card rv"><h3>Simplifier</h3><p>Des outils clairs et faciles à prendre en main.</p></div>
+        <div class="card rv"><h3>Protéger</h3><p>Vos données et votre réputation en sécurité.</p></div>
+        <div class="card rv"><h3>Automatiser</h3><p>Moins de tâches répétitives, plus de résultats.</p></div>
+      </div>
+    </div>
+
+    <div class="about-side">
+      <figure class="photo rv">
+        <img src="images/about.jpg" alt="Équipe 2A SIDOF SERVICES" loading="lazy" onerror="this.remove()">
+        <figcaption><svg class="i"><use href="#pin"/></svg> Siège · Mènontin, Cotonou</figcaption>
+      </figure>
+      <div class="stats">
+        <div class="card rv"><strong class="num" id="years" data-n="5" data-s="+">5+</strong><span>années d'expérience</span></div>
+        <div class="card rv"><strong class="num" data-n="12">12</strong><span>domaines d'expertise</span></div>
+        <div class="card rv"><strong class="num" data-n="4">4</strong><span>bureaux dans le monde</span></div>
+        <div class="card rv"><strong class="num" data-n="24" data-s="h">24h</strong><span>délai de réponse</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="section alt" id="services">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Nos services</p>
+      <h2 class="rv">Cinq expertises clés pour <span class="grad">digitaliser votre activité</span></h2>
+      <p class="muted rv">De l'idée au produit final : des solutions sur mesure, conçues pour durer.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc rv" style="--a:#19e68c;--b:#0ea5e9">
+        <div class="media"><svg class="i big"><use href="#code"/></svg><img src="images/service-1.jpg" alt="Sites web et applications mobiles" loading="lazy" onerror="this.remove()"><em>01</em></div>
+        <div class="body">
+          <h3>Sites web &amp; applications mobiles</h3>
+          <p>Sites vitrines, plateformes sur mesure et applications Android/iOS rapides, élégantes et pensées pour convertir.</p>
+          <a href="#contact" data-service="Sites web & applications mobiles">Parler de ce service <svg class="i"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="svc rv" style="--a:#f59e0b;--b:#ef4444">
+        <div class="media"><svg class="i big"><use href="#cart"/></svg><img src="images/service-2.jpg" alt="E-commerce" loading="lazy" onerror="this.remove()"><em>02</em></div>
+        <div class="body">
+          <h3>E-commerce</h3>
+          <p>Boutiques en ligne complètes avec paiement sécurisé (Mobile Money, cartes) et suivi des commandes.</p>
+          <a href="#contact" data-service="E-commerce">Parler de ce service <svg class="i"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="svc rv" style="--a:#8b7bff;--b:#22d3ee">
+        <div class="media"><svg class="i big"><use href="#layers"/></svg><img src="images/service-3.jpg" alt="Logiciels de gestion" loading="lazy" onerror="this.remove()"><em>03</em></div>
+        <div class="body">
+          <h3>Logiciels de gestion</h3>
+          <p>ERP, CRM et solutions RH pour piloter ventes, stocks, clients et équipes depuis un seul tableau de bord.</p>
+          <a href="#contact" data-service="Logiciels de gestion (ERP, CRM, RH)">Parler de ce service <svg class="i"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="svc rv" style="--a:#ec4899;--b:#8b5cf6">
+        <div class="media"><svg class="i big"><use href="#cpu"/></svg><img src="images/service-4.jpg" alt="Intelligence artificielle" loading="lazy" onerror="this.remove()"><em>04</em></div>
+        <div class="body">
+          <h3>Intelligence artificielle</h3>
+          <p>Assistants intelligents, chatbots et automatisation pour gagner du temps et mieux exploiter vos données.</p>
+          <a href="#contact" data-service="Intelligence artificielle">Parler de ce service <svg class="i"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="svc rv" style="--a:#10b981;--b:#0f766e">
+        <div class="media"><svg class="i big"><use href="#shield"/></svg><img src="images/service-5.jpg" alt="Cybersécurité" loading="lazy" onerror="this.remove()"><em>05</em></div>
+        <div class="body">
+          <h3>Cybersécurité</h3>
+          <p>Audit, sécurisation de vos plateformes et surveillance continue contre les cyberattaques et la fraude.</p>
+          <a href="#contact" data-service="Cybersécurité">Parler de ce service <svg class="i"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <p class="more rv"><b>Et aussi :</b> branding · dématérialisation (GED/OCR) · vente et maintenance de matériel informatique · intermédiation commerciale</p>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow rv">Contact</p>
+      <h2 class="rv">Parlons de <span class="grad">votre projet</span></h2>
+      <p class="muted rv">Nous répondons sous 24 h ouvrées.</p>
+    </div>
+
+    <div class="contact">
+      <div class="infos">
+        <a class="card info rv" href="mailto:contact@2asidof.com"><span class="ico"><svg class="i"><use href="#mail"/></svg></span><div><small>Email</small><strong>contact@2asidof.com</strong></div></a>
+        <a class="card info rv" href="https://wa.me/2290191995991" target="_blank" rel="noopener"><span class="ico"><svg class="i"><use href="#wa"/></svg></span><div><small>Téléphone / WhatsApp</small><strong>+229 01 919 959 91</strong></div></a>
+        <div class="card info rv"><span class="ico"><svg class="i"><use href="#pin"/></svg></span><div><small>Siège social</small><strong>Mènontin, Cotonou, Bénin</strong></div></div>
+        <div class="card info rv"><span class="ico"><svg class="i"><use href="#pin"/></svg></span><div><small>Bureaux de représentation</small><strong>Paris · Abidjan · Kinshasa</strong></div></div>
+      </div>
+
+      <form class="form rv" id="form" novalidate>
+        <h3>Envoyez-nous un message</h3>
+        <div class="field"><label for="name">Nom complet *</label><input id="name" name="name" autocomplete="name" placeholder="Ex. Awa Koffi"><small class="err" id="e-name"></small></div>
+        <div class="field"><label for="email">Email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com"><small class="err" id="e-email"></small></div>
+        <div class="field"><label for="service">Service concerné</label>
+          <select id="service" name="service">
+            <option>Je ne sais pas encore</option>
+            <option>Sites web &amp; applications mobiles</option>
+            <option>E-commerce</option>
+            <option>Logiciels de gestion (ERP, CRM, RH)</option>
+            <option>Intelligence artificielle</option>
+            <option>Cybersécurité</option>
+            <option>Autre service</option>
+          </select>
+        </div>
+        <div class="field"><label for="message">Votre message *</label><textarea id="message" name="message" rows="5" placeholder="Parlez-nous de votre projet…"></textarea><small class="err" id="e-message"></small></div>
+        <div class="actions">
+          <button class="btn btn-main" type="submit" data-ch="wa"><svg class="i"><use href="#wa"/></svg> Via WhatsApp</button>
+          <button class="btn btn-ghost" type="submit" data-ch="mail"><svg class="i"><use href="#mail"/></svg> Par email</button>
+        </div>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ========== PIED DE PAGE ========== -->
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a href="#accueil" class="logo"><span class="mark"><b>2A</b><img src="images/logo.png" alt="" onerror="this.remove()"></span><span class="logo-t"><strong>2A SIDOF</strong><small>SERVICES</small></span></a>
+      <p class="muted">Agence de développement numérique.<br><em>Solutions digitales sans frontières.</em></p>
+    </div>
+    <div><h4>Navigation</h4><a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+    <div><h4>Contact</h4><a href="mailto:contact@2asidof.com">contact@2asidof.com</a><a href="https://wa.me/2290191995991" target="_blank" rel="noopener">+229 01 919 959 91</a><span>Mènontin, Cotonou, Bénin</span></div>
+    <div><h4>Nos engagements</h4><span>✓ Réponse sous 24 h</span><span>✓ Devis gratuit</span><span>✓ Livraison dans les délais</span><span>✓ Support après livraison</span></div>
+  </div>
+  <div class="wrap foot-bottom"><p>© <span id="year">2025</span> 2A SIDOF SERVICES. Tous droits réservés.</p><p>Cotonou · Paris · Abidjan · Kinshasa</p></div>
+</footer>
+
+<a class="fab wa" href="https://wa.me/2290191995991" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i"><use href="#wa"/></svg></a>
+<button class="fab top" id="top" type="button" aria-label="Retour en haut"><svg class="i"><use href="#up"/></svg></button>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>
