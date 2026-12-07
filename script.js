@@ -294,7 +294,7 @@
     "ERP, CRM et solutions RH pour piloter ventes, stocks, clients et équipes depuis un seul tableau de bord.":"ERP, CRM and HR solutions to manage sales, inventory, customers and teams from a single dashboard.",
     "Assistants intelligents, chatbots et automatisation pour gagner du temps et mieux exploiter vos données.":"Smart assistants, chatbots and automation to save time and make better use of your data.",
     "Audit, sécurisation de vos plateformes et surveillance continue contre les cyberattaques et la fraude.":"Audits, platform hardening and continuous monitoring against cyberattacks and fraud.",
-    "Parler de ce service":"Talk about this service",
+    "Démarrer ce projet":"Start this project",
     "Et aussi :":"Also:",
     "branding · dématérialisation (GED/OCR) · vente et maintenance de matériel informatique · intermédiation commerciale":"branding · document digitization (EDM/OCR) · IT hardware sales and maintenance · business brokerage",
     /* Contact */
@@ -319,8 +319,8 @@
     "Agence de développement numérique.":"Digital development agency.",
     "Solutions digitales sans frontières.":"Digital solutions without borders.",
     "Nos engagements":"Our commitments",
-    "✓ Réponse sous 24 h":"✓ Reply within 24 h","✓ Devis gratuit":"✓ Free quote",
-    "✓ Livraison dans les délais":"✓ On-time delivery","✓ Support après livraison":"✓ After-sales support",
+    "Réponse sous 24 h":"Reply within 24 h","Devis gratuit":"Free quote",
+    "Livraison dans les délais":"On-time delivery","Support après livraison":"After-sales support",
     "2A SIDOF SERVICES. Tous droits réservés.":"2A SIDOF SERVICES. All rights reserved.",
     /* Accessibilité */
     "Navigation principale":"Main navigation","Changer de thème":"Switch theme",
