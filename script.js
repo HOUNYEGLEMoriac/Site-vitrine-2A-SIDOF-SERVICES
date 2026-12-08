@@ -489,3 +489,50 @@
   go(0);
   start();
 })();
+
+/* Démarrer un projet : ouvre WhatsApp */
+(() => {
+  'use strict';
+  const NUM = '2290191995991';
+  const re = /^(démarrer un projet|start a project)/i;
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a');
+    if (!a || a.hasAttribute('data-service')) return;
+    if (!re.test(a.textContent.trim())) return;
+    e.preventDefault();
+    let lang = 'fr';
+    try { lang = localStorage.getItem('lang') || 'fr'; } catch (err) {}
+    const msg = lang === 'en'
+      ? 'Hello 2A SIDOF SERVICES, I would like to start a project.'
+      : 'Bonjour 2A SIDOF SERVICES, je souhaite démarrer un projet.';
+    window.open('https://wa.me/' + NUM + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  }, true);
+})();
+
+/* Services : le bouton ouvre WhatsApp avec le service */
+(() => {
+  'use strict';
+  const NUM = '2290191995991';
+  const en = s => {
+    const t = s.toLowerCase();
+    if (t.includes('cyber')) return 'Cybersecurity';
+    if (t.includes('intelligence')) return 'Artificial intelligence';
+    if (t.includes('commerce')) return 'E-commerce';
+    if (t.includes('gestion') || t.includes('erp')) return 'Business software (ERP, CRM, HR)';
+    if (t.includes('site') || t.includes('mobile')) return 'Websites & mobile apps';
+    return s;
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-service]');
+    if (!a) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const svc = a.dataset.service || '';
+    let lang = 'fr';
+    try { lang = localStorage.getItem('lang') || 'fr'; } catch (err) {}
+    const msg = lang === 'en'
+      ? `Hello 2A SIDOF SERVICES, I would like to start a project: ${en(svc)}.`
+      : `Bonjour 2A SIDOF SERVICES, je souhaite démarrer un projet : ${svc}.`;
+    window.open('https://wa.me/' + NUM + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  }, true);
+})();

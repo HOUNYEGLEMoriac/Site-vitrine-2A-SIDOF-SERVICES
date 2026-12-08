@@ -499,3 +499,6 @@ main,.footer{transition:opacity .18s ease}
 :root,[data-theme=light]{--ink:#24c402;--violet:#24c402}
 [data-theme=light] .grad,.grad,.word{color:#24c402!important}
 [data-theme=light] .eyebrow,[data-theme=light] .values h3,[data-theme=light] .status,[data-theme=light] .foot-grid em{color:#24c402!important}
+
+/* Footer : téléphone + WhatsApp côte à côte */
+.foot-grid .ct .ph{stroke:var(--brand);margin-right:-.25rem}
