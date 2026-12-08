@@ -530,3 +530,18 @@ main,.footer{transition:opacity .18s ease}
 .foot-grid .slg{display:inline-flex!important;flex-wrap:wrap;align-items:center!important;gap:0;line-height:1.5}
 .foot-grid .slg span{margin:0!important;padding:0!important;line-height:1.5!important;display:block!important}
 .foot-grid .slg i{align-self:center!important;margin:0 .45rem!important;position:relative;top:1px;width:6px;height:6px}
+
+/* À propos : cartes sous la photo, chiffres sous le texte */
+.about-side .values{margin-top:0}
+.about > div:first-child .stats{margin-top:1.8rem}
+
+/* À propos : dernières rangées alignées en bas (ordinateur) */
+@media (min-width:981px){
+  .about{align-items:stretch}
+  .about-side{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+  .about > div:first-child{display:flex;flex-direction:column}
+  .about > div:first-child .muted{margin-bottom:1.8rem}
+  .about > div:first-child .stats{margin-top:auto}
+  .about-side .values{margin-top:0}
+  .about-side .values .card,.about > div:first-child .stats .card{min-height:128px}
+}
