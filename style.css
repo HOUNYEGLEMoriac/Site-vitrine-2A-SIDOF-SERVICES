@@ -513,3 +513,20 @@ main,.footer{transition:opacity .18s ease}
 /* Toast : totalement caché tant qu'il n'est pas utilisé */
 .toast{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,calc(100% + 40px));transition:transform .5s var(--ease),opacity .3s,visibility 0s .5s}
 .toast.show{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0);transition:transform .5s var(--ease),opacity .3s,visibility 0s}
+
+/* Grands écrans : contenu plus large, marges réduites */
+.wrap{width:min(1680px,100% - clamp(40px,6vw,120px))}
+
+/* Slogan du footer : mots séparés par un point vert */
+.slg{display:inline-flex;flex-wrap:wrap;align-items:center;row-gap:.2rem}
+.slg i{display:block;flex:none;width:6px;height:6px;border-radius:50%;background:#24c402;margin:0 .7rem}
+
+/* Slogan du footer : une seule ligne, alignée */
+.foot-grid .slg{display:flex!important;flex-wrap:wrap;align-items:center;gap:0;margin-top:.2rem}
+.foot-grid .slg span{display:inline!important;color:#24c402!important;line-height:1.4}
+.foot-grid .slg i{display:block!important;flex:none;width:6px;height:6px;border-radius:50%;background:#24c402;margin:0 .4rem!important}
+
+/* Slogan du footer : points centrés verticalement entre les mots */
+.foot-grid .slg{display:inline-flex!important;flex-wrap:wrap;align-items:center!important;gap:0;line-height:1.5}
+.foot-grid .slg span{margin:0!important;padding:0!important;line-height:1.5!important;display:block!important}
+.foot-grid .slg i{align-self:center!important;margin:0 .45rem!important;position:relative;top:1px;width:6px;height:6px}

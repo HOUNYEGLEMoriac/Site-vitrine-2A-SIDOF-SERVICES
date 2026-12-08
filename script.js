@@ -324,6 +324,11 @@
     "2A SIDOF SERVICES. Tous droits réservés.":"2A SIDOF SERVICES. All rights reserved.",
     /* Accessibilité */
     "Navigation principale":"Main navigation","Changer de thème":"Switch theme",
+    "5 domaines d'expertise":"5 areas of expertise",
+    ": sites web & applications mobiles, e-commerce, logiciels de gestion, intelligence artificielle et cybersécurité.":": websites & mobile apps, e-commerce, business software, artificial intelligence and cybersecurity.",
+    "Simplifiez, protégez, automatisez.":"Simplify, protect, automate.",
+    "Simplifiez, protégez, automatisez":"Simplify, protect, automate",
+    "Simplifiez":"Simplify","Protégez":"Protect","Automatisez":"Automate",
     "Ouvrir le menu":"Open menu","Fermer le menu":"Close menu","Retour en haut":"Back to top"
   };
   const P = [
