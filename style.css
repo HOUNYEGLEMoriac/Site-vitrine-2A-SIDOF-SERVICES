@@ -502,3 +502,14 @@ main,.footer{transition:opacity .18s ease}
 
 /* Footer : téléphone + WhatsApp côte à côte */
 .foot-grid .ct .ph{stroke:var(--brand);margin-right:-.25rem}
+
+/* À propos : photo et chiffres à gauche, texte à droite */
+@media (min-width:981px){
+  .about{grid-template-columns:.9fr 1.1fr}
+  .about > .about-side{order:1}
+  .about > div:first-child{order:2}
+}
+
+/* Toast : totalement caché tant qu'il n'est pas utilisé */
+.toast{opacity:0;visibility:hidden;pointer-events:none;transform:translate(-50%,calc(100% + 40px));transition:transform .5s var(--ease),opacity .3s,visibility 0s .5s}
+.toast.show{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0);transition:transform .5s var(--ease),opacity .3s,visibility 0s}
